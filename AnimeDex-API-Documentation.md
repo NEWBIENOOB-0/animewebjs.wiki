@@ -13,7 +13,7 @@ https://api.anime-dex.workers.dev/
 - **Endpoint**: `/home`
 - **Description**: Get trending anime from Anilist and popular anime from GogoAnime.
 - **Example**:
-  https://api1.anime-dex.workers.dev/home
+  https://api.cloudyflare.workers.dev//home
 
 ### 2. Search
 - **Endpoint**: `/search/{query}`
@@ -21,7 +21,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{query}`: Anime name for searching.
 - **Example**:
-  https://api1.anime-dex.workers.dev/search/one-punch-man-dub
+  https://api.cloudyflare.workers.dev//search/one-punch-man-dub
 
 ### 3. Anime Details
 - **Endpoint**: `/anime/{id}`
@@ -29,7 +29,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{id}`: Gogoanime anime ID.
 - **Example**:
-  https://api1.anime-dex.workers.dev/anime/one-punch-man-dub
+  https://api.cloudyflare.workers.dev//anime/one-punch-man-dub
 
 ### 4. Episode Stream URLs
 - **Endpoint**: `/episode/{id}`
@@ -37,7 +37,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{id}`: Gogoanime episode ID.
 - **Example**:
-  https://api1.anime-dex.workers.dev/episode/one-punch-man-dub-episode-1
+  https://api.cloudyflare.workers.dev//episode/one-punch-man-dub-episode-1
 
 ### 5. Episode Download URLs
 - **Endpoint**: `/download/{id}`
@@ -45,7 +45,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{id}`: Gogoanime episode ID.
 - **Example**:
-  https://api1.anime-dex.workers.dev/download/one-punch-man-dub-episode-1
+  https://api.cloudyflare.workers.dev//download/one-punch-man-dub-episode-1
 
 ### 6. Recent Releases
 - **Endpoint**: `/recent/{page}`
@@ -53,7 +53,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{page}`: Page number (1, 2, 3, ...).
 - **Example**:
-  https://api1.anime-dex.workers.dev/recent/one-punch-man-dub
+  https://api.cloudyflare.workers.dev//recent/one-punch-man-dub
 
 ### 7. Recommendations
 - **Endpoint**: `/recommendations/{query}`
@@ -61,7 +61,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{query}`: Anime name.
 - **Example**:
-  https://api1.anime-dex.workers.dev/recommendations/one-punch-man-dub
+  https://api.cloudyflare.workers.dev//recommendations/one-punch-man-dub
 
 ### 8. Popular Anime
 - **Endpoint**: `/gogoPopular/{page}`
@@ -69,7 +69,7 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{page}`: Page number (1, 2, 3, ...).
 - **Example**:
-  https://api1.anime-dex.workers.dev/gogoPopular/
+  https://api.cloudyflare.workers.dev//gogoPopular/
 
 ### 9. Upcoming Releases
 - **Endpoint**: `/upcoming/{page}`
@@ -77,6 +77,6 @@ https://api.anime-dex.workers.dev/
 - **Parameters**:
   - `{page}`: Page number (1, 2, 3, ...).
 - **Example**:
-  https://api1.anime-dex.workers.dev/upcoming/
+  https://api.cloudyflare.workers.dev//upcoming/
 
 
